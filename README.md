@@ -1,16 +1,65 @@
-# React + Vite
+ 🐕 Dogstudio Clone (3D Edition)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive, high-performance 3D web experience inspired by Dogstudio, built using **React** and **Three.js**.
+ It is an "Recreated a modern creative agency website experience inspired by Dogstudio".
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ 📌 Table of Contents
+* [Features](#features)
+* [Tech Stack](#tech-stack)
+* [3D Implementation](#3d-implementation)
+* [Getting Started](#getting-started)
+* [Project Structure](#project-structure)
+* [Contributing](#contributing)
+* [Author](#author)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ ✨ Features
 
-## Expanding the ESLint configuration
+* 3D Scene Rendering: High-quality 3D models integrated directly into the DOM.
+* Interactive Shaders: Custom GLSL shaders for organic deformations and transitions.
+* Smooth Camera Transitions: Physics-based camera movement triggered by scroll.
+* Asset Optimization: Compressed GLTF/GLB models for fast loading times.
+* Immersive UI: Minimalist overlay that complements the 3D environment.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ 🛠 Tech Stack
+
+* **Core:** [Three.js](https://threejs.org/)
+* **React Bridge:** [React Three Fiber (R3F)](https://docs.pmnd.rs/react-three-fiber)
+* **Utilities:** [Drei](https://github.com/pmndrs/drei) (for helpers and abstractions)
+* **Animations:** [GSAP](https://greensock.com/gsap/)
+* **Build Tool:** Vite
+
+ 🧊 3D Implementation
+
+This project utilizes advanced WebGL techniques:
+* Raycasting: For detecting mouse interactions with 3D objects.
+* Post-Processing: Bloom and Grain effects to match the Dogstudio aesthetic.
+* Environment Mapping: Custom HDRIs for realistic lighting and reflections.
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repo:
+   ```bash
+   git clone [https://github.com/ChandanaB-Source/Dogstudio-Clone.git](https://github.com/ChandanaB-Source/Dogstudio-Clone.git)
+
+2. Install dependencies:
+    ```bash
+    npm install
+3.  Run development Server:
+    ```bash
+    npm run server
+4.  Server
+    ```bash
+    cd react-dog-main
+
+👤 Author:
+          ​Chandana B
+          ​GitHub: @ChandanaB-Source
+
+    
+ 
