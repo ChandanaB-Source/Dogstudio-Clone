@@ -45,21 +45,21 @@ This project utilizes advanced WebGL techniques:
 
 1. Clone the repo:
    ```bash
-   git clone [https://github.com/ChandanaB-Source/Dogstudio-Clone.git](https://github.com/ChandanaB-Source/Dogstudio-Clone.git)
+   git clone [https://github.com/ChandanaB-Source/Dogstudio-Clone.git]
 
 2. Install dependencies:
     ```bash
     npm install
+    
 3.  Run development Server:
     ```bash
-    npm run server
-4.  Server
-    ```bash
     cd react-dog-main
+    npm run dev
+  
+    
 
-👤 Author:
-          ​Chandana B
-          ​GitHub: @ChandanaB-Source
+👤 Author:  Chandana B
+          ​
 
     
  
